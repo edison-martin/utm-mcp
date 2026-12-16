@@ -1,0 +1,25 @@
+[project]
+name = "utm-mcp"
+version = "0.1.0"
+description = "MCP server that builds and audits UTM campaign links against GA4 rules"
+readme = "README.md"
+authors = [
+    { name = "Edison Martin", email = "edisonmartin@gmail.com" }
+]
+requires-python = ">=3.10"
+license = "MIT"
+dependencies = [
+    "mcp[cli]>=2.0",
+]
+
+[project.scripts]
+utm-mcp = "utm_mcp:main"
+
+[build-system]
+requires = ["uv_build>=0.12.10,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
